@@ -15,7 +15,7 @@ Most of my time goes into retrieval-augmented generation, speech AI and computer
 ## Projects
 
 - [KhammaGhani](https://github.com/khushiverma631/khammaghani-kiosk) (hackathon prototype): a voice-based hotel check-in kiosk designed for Hindi, English and code-mixed guest requests.
-- [AskMyDoc](https://github.com/khushiverma631/RAG-Based-CHATBOT-): a RAG chatbot for multiple PDFs using PyMuPDF, Sentence Transformers, FAISS, Groq and Flask. The correct chunk was in the top 3 for 25 of 30 test questions.
+- [AskMyDoc](https://github.com/khushiverma631/RAG-Based-CHATBOT-): a RAG chatbot for multiple PDFs using PyMuPDF, Sentence Transformers, FAISS, Groq and Flask. The correct chunk was in the top 3 for 75 of 100 test questions.
 - [Solar filament segmentation](https://github.com/khushiverma631/solar-filament-segmentation): U-Net segmentation of H-alpha solar images, reaching 0.67 Dice and 0.54 IoU on validation.
 - [TranscriptIQ](https://github.com/khushiverma631/TranscriptIQ): semantic search over meeting transcripts, returning relevant segments with timestamps.
 
